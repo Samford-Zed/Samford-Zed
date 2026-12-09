@@ -21,8 +21,8 @@
 
 ---
 
-<a href="https://drive.google.com/file/d/1ONyiB3RWKWt6UQlSzsjWmnlLqh0OVl71/view?usp=sharing" target="_blank">
-  <img src="https://img.shields.io/badge/Resume-View%20PDF-orange?style=for-the-badge"/>
+<a href="https://drive.google.com/file/d/1BDbYd-3zxYmlN0CD8fFzck_dTJJekOX6/view?usp=drive_link" target="_blank">
+  <img src="https://img.shields.io/badge/Resume-View%20PDF-orange?style=for-the-badge" alt="View Resume PDF"/>
 </a>
 
 ---
